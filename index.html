@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Aviator Predictor Kenya 🇰🇪</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #111;
+      color: #fff;
+      text-align: center;
+      padding: 50px;
+    }
+    .predict-box {
+      background: #222;
+      padding: 20px;
+      border-radius: 10px;
+      display: inline-block;
+    }
+    .prediction {
+      font-size: 48px;
+      color: #00ff99;
+    }
+    button {
+      padding: 12px 24px;
+      font-size: 18px;
+      margin-top: 20px;
+      cursor: pointer;
+      border: none;
+      border-radius: 5px;
+    }
+    .betika-button {
+      background-color: #fdd835;
+      color: #000;
+      font-weight: bold;
+      box-shadow: 0 4px 6px rgba(0,0,0,0.3);
+    }
+  </style>
+</head>
+<body>
+  <h1>Aviator Predictor 🇰🇪</h1>
+  <div class="predict-box">
+    <p>Next Prediction:</p>
+    <div class="prediction" id="prediction">--</div>
+    <button onclick="generatePrediction()">Predict Again</button>
+    <br><br>
+    <a href="https://www.betika.com" target="_blank">
+      <button class="betika-button">🔗 Visit Betika to Play</button>
+    </a>
+  </div>
+
+  <script>
+    function generatePrediction() {
+      const value = (Math.random() * 10 + 1).toFixed(2);
+      document.getElementById('prediction').textContent = value + "x";
+    }
+
+    setInterval(generatePrediction, 10000);
+    generatePrediction();
+  </script>
+</body>
+</html>
